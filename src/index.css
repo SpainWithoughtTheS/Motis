@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --b:#e5e7eb; --t:#111827; }
+.border{border:1px solid var(--b)}
+.rounded-2xl{border-radius:16px}
+.rounded-xl{border-radius:12px}
+.bg-white{background:#fff}
+.bg-black{background:#000;color:#fff}
+.bg-neutral-50{background:#fafafa}
+.bg-neutral-100{background:#f5f5f5}
+.text-neutral-500{color:#6b7280}
+.text-neutral-600{color:#4b5563}
+.text-rose-600{color:#dc2626}
+.text-emerald-600{color:#059669}
+.shadow-sm{box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.shadow{box-shadow:0 4px 10px rgba(0,0,0,.08)}
+.border-green-500{border-color:#10b981}
+.border-rose-500{border-color:#ef4444}
+.ring-2{box-shadow:0 0 0 2px #111827}
